@@ -82,3 +82,12 @@ Clock commands:
 See [README-MORE.md](README-MORE.md) for detailed bank setup, clock and RESET options, web-manager workflows, diagnostics, serial commands, and build instructions. Hardware and driver notes are in [ComputerCard-notes.md](ComputerCard-notes.md).
 
 Known issue: ADC readings can fluctuate, most noticeably as sample-pitch variation. Feedback and collaboration are welcome.
+
+## Licence
+
+Copyright (c) Tristan Rowley.
+
+The firmware is licensed under the [GNU General Public License v3.0](LICENSE). You can use,
+change and share it, including in things you sell, as long as you publish the source of your
+version under the same licence. The doctea libraries it uses are under the Mozilla Public
+License 2.0.
