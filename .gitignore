@@ -9,3 +9,4 @@ include/__version.h
 *__pycache__*
 *.pyc
 firmware/checkpoints
+platformio_local.ini

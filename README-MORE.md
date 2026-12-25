@@ -96,7 +96,15 @@ Connect to the serial console and enter `help` for the available commands. Press
 
 ## Development and release builds
 
-This is a PlatformIO project for VS Code, using Arduino and the Earle Philhower RP2040 core. Dependencies include the local `parameters`, `foundling`, `midihelpers`, `saveloadlib` and `seqlib` libraries, plus patched uClock and TinyUSB dependencies. See `platformio.ini` build flags and `include/Config.h` for configuration.
+This is a PlatformIO project for VS Code, using Arduino and the Earle Philhower RP2040 core. `platformio.ini` fetches all its libraries from GitHub on the first build: the doctea `foundling`, `midihelpers`, `parameters`, `saveloadlib` and `seqlib` libraries, plus doctea's patched forks of uClock, TinyUSB and Functional-Vlpp. See `platformio.ini` build flags and `include/Config.h` for configuration.
+
+```sh
+git clone https://github.com/doctea/compulidian
+cd compulidian
+pio run -e rpipico_16mb        # or rpipico, rpipico_16mb_with_cv_clock_input
+```
+
+To build against local working copies of the libraries instead, copy `platformio_local.ini.example` to `platformio_local.ini` and set the path to your copies. PlatformIO reads it after `platformio.ini`, and its `lib_deps` and `lib_extra_dirs` replace the public ones. `platformio_local.ini` is gitignored.
 
 The pinned ComputerCard reference, local driver changes and optional legacy ADC divider are documented in [ComputerCard-notes.md](ComputerCard-notes.md).
 

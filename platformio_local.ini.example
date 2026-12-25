@@ -1,0 +1,34 @@
+;; Local library setup for developing Compulidian and the doctea libraries side by side.
+;;
+;; Copy this file to platformio_local.ini (which is gitignored). PlatformIO reads it after
+;; platformio.ini, and the options below replace the public lib_deps, so the build uses the
+;; working copies in my_libraries instead of fresh downloads from GitHub. The other
+;; environments extend env:rpipico, so they pick this up too.
+;; Change the path to wherever your copies live.
+
+[env:rpipico]
+lib_deps = 
+    ;; core support libraries
+    Adafruit TinyUSB Library    ; Need to use the patched version below
+    ; Adafruit TinyUSB Library=https://github.com/doctea/Adafruit_TinyUSB_Arduino
+	ArxTypeTraits
+    functional-vlpp             ; Need to use the patched version below
+    ; functional-vlpp=https://github.com/doctea/Functional-Vlpp
+    MIDI Library
+    SimplyAtomic=https://github.com/wizard97/SimplyAtomic
+    uClock                      ; Need to use the patched version below
+    ; uClock=https://github.com/doctea/uClock#fix/external-sync
+
+	;; my custom libraries
+    ;https://github.com/doctea/foundling
+	;https://github.com/doctea/midihelpers      
+    ;https://github.com/doctea/parameters
+    ;https://github.com/doctea/seqlib
+    foundling
+    midihelpers
+    parameters
+    seqlib
+
+lib_extra_dirs =  
+	lib
+	C:\Users\doctea\Documents\Arduino\my_libraries     ; working copies of the doctea libraries, shared between projects
