@@ -112,6 +112,5 @@ In VS Code, run **Tasks: Run Task > Build release firmware** to build the three 
 
 - `firmware/firmware_rpipico.uf2`
 - `firmware/firmware_rpipico_16mb.uf2`
-- `firmware/firmware_rpipico_16mb_with_cv_clock_input.uf2`
 
 Nothing is uploaded. Existing release files are not changed if a build fails.

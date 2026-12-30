@@ -8,8 +8,7 @@ A mutating Euclidean drum machine for the [Music Thing Workshop Computer](https:
 
 Choose the firmware for your card:
 
-- 16 MB, CV clock enabled: [Download UF2](https://github.com/doctea/Compulidian/blob/main/firmware/firmware_rpipico_16mb_with_cv_clock_input.uf2)
-- 16 MB, CV clock disabled: [Download UF2](https://github.com/doctea/Compulidian/blob/main/firmware/firmware_rpipico_16mb.uf2)
+- 16 MB, CV clock enabled: [Download UF2](https://github.com/doctea/Compulidian/blob/main/firmware/firmware_rpipico_16mb.uf2)
 - 2 MB, untested: [Download UF2](https://github.com/doctea/Compulidian/blob/main/firmware/firmware_rpipico.uf2)
 
 Connect the card to your computer and open the [Compulidian web manager](https://compulidian-production.up.railway.app/) in a Web MIDI-capable browser such as Chrome. Use it to choose or edit sample banks and change settings.
@@ -91,3 +90,5 @@ The firmware is licensed under the [GNU General Public License v3.0](LICENSE). Y
 change and share it, including in things you sell, as long as you publish the source of your
 version under the same licence. The doctea libraries it uses are under the Mozilla Public
 License 2.0.
+
+include/ComputerCard.h is adapted from Chris Johnson's ComputerCard library under the MIT License.
