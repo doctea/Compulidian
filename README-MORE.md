@@ -42,13 +42,13 @@ Fills and phrase mutations follow musical progression rather than playback phase
 
 ## Web manager workflows
 
-Connect the device by USB and open the deployed [Compulidian web manager](https://compulidian-production.up.railway.app/) in a Web MIDI-capable browser. To run a local copy instead:
+Connect the device by USB and open the deployed [Compulidian web manager](https://doctea.github.io/Compulidian/) in a Web MIDI-capable browser. To run a local copy instead:
 
 ```sh
 python3 -m http.server 8082 --directory web
 ```
 
-Then open `http://localhost:8082/compulidian_manager.html`.
+Then open `http://localhost:8082/`.
 
 - **Playing bank** changes playback without changing the editor. **Save settings** remembers the playing bank, switch role, CV clock and Euclidean options. It does not save bank edits or sample tags.
 - **Edit bank** loads one of four editable slots. Empty slots start as unassigned drafts. Browsing does not switch playback. Leaving a modified draft asks for confirmation; failed reads leave the draft intact.

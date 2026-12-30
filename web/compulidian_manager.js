@@ -2850,7 +2850,7 @@ if (location.protocol === 'file:') {
   const w = document.getElementById('server-warning');
   w.style.display = 'block';
   w.innerHTML += `<br><br><strong>Quick fix:</strong> open a terminal in the
-    <code>tools/web/</code> folder and run:<br>
+    <code>web/</code> folder and run:<br>
     <code>python3 -m http.server 8080</code><br>
-    then open <code>http://localhost:8080/compulidian_manager.html</code>`;
+    then open <code>http://localhost:8080/</code>`;
 }

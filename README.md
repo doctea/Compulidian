@@ -11,7 +11,7 @@ Choose the firmware for your card:
 - 16 MB, CV clock enabled: [Download UF2](https://github.com/doctea/Compulidian/blob/main/firmware/firmware_rpipico_16mb.uf2)
 - 2 MB, untested: [Download UF2](https://github.com/doctea/Compulidian/blob/main/firmware/firmware_rpipico.uf2)
 
-Connect the card to your computer and open the [Compulidian web manager](https://compulidian-production.up.railway.app/) in a Web MIDI-capable browser such as Chrome. Use it to choose or edit sample banks and change settings.
+Connect the card to your computer and open the [Compulidian web manager](https://doctea.github.io/Compulidian/) in a Web MIDI-capable browser such as Chrome. Use it to choose or edit sample banks and change settings.
 
 ## What it does
 
