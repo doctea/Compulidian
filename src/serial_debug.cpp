@@ -354,7 +354,7 @@ volatile uint32_t pulse_1_transitions = 0;
           #ifdef ENABLE_LITTLEFS
             extern ISaveableSettingHost* SL_ROOT;
             if (SL_ROOT) {
-                LinkedList<String> lines;
+                GenericList<String> lines;
                 sl_save_to_linkedlist(SL_ROOT, lines, SL_SCOPE_ALL);
                 for (size_t i = 0; i < lines.size(); i++) Serial_println(lines.get(i));
             } else {

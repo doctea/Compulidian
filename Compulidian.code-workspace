@@ -11,6 +11,18 @@
 		},
 		{
 			"path": "../my_libraries/seqlib"
+		},
+		{
+			"path": "../my_libraries/Adafruit_TinyUSB_Arduino"
+		},
+		{
+			"path": "../my_libraries/foundling"
+		},
+		{
+			"path": "../my_libraries/mymenu"
+		},
+		{
+			"path": "../my_libraries/saveloadlib"
 		}
 	],
 	"settings": {
@@ -33,6 +45,10 @@
 			"tuple": "cpp",
 			"utility": "cpp",
 			"variant": "cpp"
+		},
+		"workbench.colorCustomizations": {
+			"statusBar.noFolderBackground": "#464F0E",
+			"statusBar.noFolderForeground": "#F9FBEA"
 		}
 	}
 }

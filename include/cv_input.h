@@ -5,7 +5,6 @@
 
 #include "parameters/Parameter.h"
 #include "parameters/FunctionParameter.h"
-#include <LinkedList.h>
 
 #include "parameter_inputs/VoltageParameterInput.h"
 
